@@ -1,7 +1,0 @@
-CVE-2026-127017_handle-type-mismatches-between-source-and-replica.patch
-CVE-2026-141140_1_handle-signal-and-slot-argument-count-mismatch.patch
-CVE-2026-141140_2_handle-invalid-format-for-a-registry-packet.patch
-CVE-2026-141140_3_handle-invalid-argument-count-when-updating-a-property.patch
-CVE-2026-141237_1_handle-property-change-with-invalid-index.patch
-CVE-2026-141237_2_handle-property-count-mismatch-when-acquiring-replicas.patch
-CVE-2026-141237_3_qremoteobjectregistry-fix-the-property-initialization.patch
